@@ -1,0 +1,6 @@
+
+{
+  "name": "H2O-Trust: Decentralized Water Data Framework",
+  "description": "A collaborative platform for utilities, government, and industry to securely share and analyze water resource data using AI-driven decentralized trust protocols.",
+  "requestFramePermissions": ["geolocation"]
+}
